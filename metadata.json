@@ -1,0 +1,6 @@
+{
+  "name": "EduGrade: Result Management System",
+  "description": "A comprehensive result management system for schools and coaching centers featuring student profiling, mark entry, and report card generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
